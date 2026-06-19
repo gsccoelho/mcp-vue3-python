@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-vue3-python"
+version = "0.0.8"
+description = "Um servidor MCP para agilizar o desenvolvimento de sistemas Vue 3 no VSCode"
+readme = "README.md"
+authors = [
+    { name = "Seu Nome", email = "seu.email@exemplo.com" }
+]
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+# Isso cria o comando global "mcp-vue3" no terminal após o pip install
+mcp-vue3 = "mcp_vue3.app:main"
+
+[tool.setuptools.packages.find]
+# Garante que o setuptools vai encontrar a pasta mcp_vue3 e seus subpacotes
+where = ["."]
+include = ["mcp_vue3*"]

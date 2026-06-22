@@ -39,8 +39,8 @@ def render(names: ModuleNames) -> str:
 </template>
 
 <script setup>
-import Alert from '../../components/atoms/alert/Alert.vue';
-import {pascal}StoreOrganism from '@/components/organism/{camel}/{pascal}StoreOrganism.vue';
+import Alert from '@/components/atoms/alert/Alert.vue';
+import {pascal}StoreOrganism from '@/components/organisms/{camel}/{pascal}StoreOrganism.vue';
 import {camel}Service from './services/{camel}Service.js';
 import {{ onMounted, ref, reactive }} from 'vue';
 import {{ useAuthStore }} from '@/stores/auth.js';

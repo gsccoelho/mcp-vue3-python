@@ -46,15 +46,22 @@ Edite o arquivo `claude_desktop_config.json`:
 
 No Claude, digite:
 
+**Para Vue 3 (Composition API):**
 ```
-Utilize a tool gerar_crud do mcp mcp-vue3-python para gerar toda a estrutura de
+Utilize a tool gerar_estrutura_vue do mcp mcp-vue3-python para gerar toda a estrutura de
 arquivos e código para o seguinte módulo: CtreProfissionais
 ```
 
-Ou com caminho base customizado:
+**Para Vue 2 (Options API):**
+```
+Utilize a tool gerar_estrutura_vue2 do mcp mcp-vue3-python para gerar toda a estrutura de
+arquivos e código para o seguinte módulo: CtreProfissionais
+```
+
+Ou com caminho base customizado (para qualquer versão):
 
 ```
-Utilize a tool gerar_crud do mcp mcp-vue3-python para gerar toda a estrutura de
+Utilize a tool gerar_estrutura_vue do mcp mcp-vue3-python para gerar toda a estrutura de
 arquivos e código para o módulo CtreProfissionais com base_path /meu-projeto/src/views/ctreProfissionais
 ```
 

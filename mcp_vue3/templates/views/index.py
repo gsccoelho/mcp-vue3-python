@@ -53,7 +53,7 @@ def render(names: ModuleNames) -> str:
 
 <script setup>
 import Alert from '@/components/atoms/alert/Alert.vue';
-import {pascal}Organism from '@/components/organism/{camel}/{pascal}Organism.vue';
+import {pascal}Organism from '@/components/organisms/{camel}/{pascal}Organism.vue';
 import {camel}Service from './services/{camel}Service.js';
 import {{ ref, reactive, computed, watch, onMounted }} from 'vue';
 import {{ useAuthStore }} from '@/stores/auth.js';
